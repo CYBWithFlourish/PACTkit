@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0b0f14;
+  --color-ink: #121820;
+  --color-line: #243041;
+  --color-emerald: #10b981;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, sfmono-regular, menlo, consolas, monospace;
+}
+
+html {
+  background: #0b0f14;
+  color: #fff;
+}
+
+body {
+  min-height: 100vh;
+  background: #0b0f14;
+  color: #fff;
+  font-family: var(--font-sans);
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background: #10b981;
+  color: #0b0f14;
+}
+
+.doc h1 {
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+.doc h2 {
+  margin-top: 2rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.doc p,
+.doc li {
+  margin-top: 0.7rem;
+  color: rgb(255 255 255 / 0.78);
+  line-height: 1.65;
+}
+
+.doc ul {
+  margin-top: 0.6rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+
+.doc a {
+  color: #10b981;
+}
+
+.doc table {
+  margin-top: 0.8rem;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.doc th,
+.doc td {
+  border-bottom: 1px solid #243041;
+  padding: 0.45rem 0.4rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.doc th {
+  color: rgb(255 255 255 / 0.45);
+  font-weight: 500;
+}
