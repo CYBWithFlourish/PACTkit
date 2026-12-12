@@ -10,7 +10,7 @@ import (
 	"strconv"
 	"time"
 
-	"gno.land/p/pactdev/pact/policy"
+	"gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
 )
 
 // PayRegistry settles one registry payment.

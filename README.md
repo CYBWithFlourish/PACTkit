@@ -4,11 +4,11 @@ Policy-Aware Commerce Toolkit for Gno.land. Three packages:
 
 | Path | Module |
 | --- | --- |
-| `p/pactdev/pact/policy` | `gno.land/p/pactdev/pact/policy` |
-| `r/pactdev/pact/paykit` | `gno.land/r/pactdev/pact/paykit` |
-| `r/pactdev/pact/demo_store` | `gno.land/r/pactdev/pact/demo_store` |
+| `p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy` | `gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy` |
+| `r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit` | `gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit` |
+| `r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/demo_store` | `gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/demo_store` |
 
-`pactdev` is the placeholder namespace. `scripts/set-ns.sh` rewrites it in `gnomod.toml` files and import paths. The checked-in value is stored in `.pact-ns`.
+`g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l` is the placeholder namespace. `scripts/set-ns.sh` rewrites it in `gnomod.toml` files and import paths. The checked-in value is stored in `.pact-ns`.
 
 ```
 caller
@@ -46,7 +46,7 @@ make fmt
 ## Direct Gno import
 
 ```go
-import "gno.land/p/pactdev/pact/policy"
+import "gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
 
 spec := policy.AllSpec(
     policy.PauseSpec(),
@@ -57,7 +57,7 @@ pol, err := spec.Compile()
 ```
 
 ```go
-import "gno.land/r/pactdev/pact/paykit"
+import "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 
 paykit.PayRegistry(cross(cur), "shop", "order-0001", 1000, "ugnot", receiver)
 ok := paykit.HasReceipt("shop", "order-0001", 1000, "ugnot", receiver)
@@ -93,7 +93,7 @@ const nonce = newNonce();
 const pay = payRegistryMsg("shop", nonce, 1000, "ugnot", receiver, { caller });
 pay.value.send; // "1000ugnot", same string as formatUgnot(1000)
 
-const client = new PACTClient({ namespace: "pactdev", rpc: ONYX_RPC });
+const client = new PACTClient({ namespace: "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l", rpc: ONYX_RPC });
 const paid = await client.hasReceipt("shop", nonce, 1000, "ugnot", receiver);
 ```
 

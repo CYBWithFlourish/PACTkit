@@ -10,7 +10,7 @@ import (
 
 	"gno.land/p/nt/testutils/v0"
 	"gno.land/p/nt/urequire/v0"
-	"gno.land/r/pactdev/pact/paykit"
+	"gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 )
 
 func coins(n int64) chain.Coins {

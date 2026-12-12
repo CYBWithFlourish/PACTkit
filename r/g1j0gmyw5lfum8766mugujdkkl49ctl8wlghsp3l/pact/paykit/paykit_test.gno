@@ -11,7 +11,7 @@ import (
 
 	"gno.land/p/nt/testutils/v0"
 	"gno.land/p/nt/urequire/v0"
-	"gno.land/p/pactdev/pact/policy"
+	"gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
 )
 
 func coins(n int64) chain.Coins {
@@ -122,7 +122,7 @@ func TestDuplicateAndExactAmount(cur realm, t *testing.T) {
 }
 
 func TestRejectsNonUserCall(cur realm, t *testing.T) {
-	testing.SetRealm(testing.NewCodeRealm("gno.land/r/pactdev/pact/zzcaller"))
+	testing.SetRealm(testing.NewCodeRealm("gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/zzcaller"))
 	testing.SetOriginSend(coins(10))
 	urequire.AbortsContains(t, cur, "user call required", func() {
 		PayRegistry(cross(cur), "missing", "nonce-001", 10, "ugnot", testutils.TestAddress("rcv-user"))

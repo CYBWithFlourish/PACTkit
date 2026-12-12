@@ -28,7 +28,7 @@ import { payRegistryMsg, PACTClient, ONYX_RPC } from "@pactkit/sdk";
 | `paykitPath(ns)` | `gno.land/r/<ns>/pact/paykit` |
 | `demoStorePath(ns)` | `gno.land/r/<ns>/pact/demo_store` |
 
-Default `ns` is `pactdev`. `ONYX_RPC` is `https://rpc.onyx.testnets.gno.land:443`. `MAINNET_RPC` is `https://rpc.gno.land:443`.
+Default `ns` is `g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l`. `ONYX_RPC` is `https://rpc.onyx.testnets.gno.land:443`. `MAINNET_RPC` is `https://rpc.gno.land:443`.
 
 ## Policy spec
 
@@ -115,7 +115,7 @@ The request body is:
 ```ts
 import { MAINNET_RPC, ONYX_RPC, PACTClient } from "@pactkit/sdk";
 
-const client = new PACTClient({ namespace: "pactdev", rpc: ONYX_RPC });
+const client = new PACTClient({ namespace: "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l", rpc: ONYX_RPC });
 
 const ok = await client.hasReceipt("shop", nonce, 1000, "ugnot", receiver);
 const receipt = await client.getReceipt("shop", nonce, 1000, "ugnot", receiver);

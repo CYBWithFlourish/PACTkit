@@ -65,7 +65,7 @@ test("call messages and gnokey command", () => {
   assert.equal(pay.type, "/vm.m_call");
   assert.equal(pay.value.caller, ADDR_B);
   assert.equal(pay.value.send, "1000ugnot");
-  assert.equal(pay.value.pkg_path, "gno.land/r/pactdev/pact/paykit");
+  assert.equal(pay.value.pkg_path, "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit");
   assert.equal(pay.value.func, "PayRegistry");
   assert.deepEqual(pay.value.args, ["shop", nonce, "1000", "ugnot", ADDR]);
 
@@ -87,7 +87,7 @@ test("call messages and gnokey command", () => {
 
 test("qeval parser reads structs and bools", () => {
   const text = [
-    `(struct{("shop" string),("${ADDR}" address),("" string),(false bool),(0 int64),(true bool),("a\\nb" string),(10 int64),(2 int64)} gno.land/r/pactdev/pact/paykit.Registry)`,
+    `(struct{("shop" string),("${ADDR}" address),("" string),(false bool),(0 int64),(true bool),("a\\nb" string),(10 int64),(2 int64)} gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit.Registry)`,
     "(true bool)",
   ].join("\n");
   const [reg, ok] = parseQEval(text);
@@ -103,7 +103,7 @@ test("qeval parser reads structs and bools", () => {
 
 test("rpc helpers decode abci_query", async () => {
   const registry = [
-    `(struct{("shop" string),("${ADDR}" address),("" string),(true bool),(5 int64),(false bool),("pause\\n" string),(9 int64),(3 int64)} gno.land/r/pactdev/pact/paykit.Registry)`,
+    `(struct{("shop" string),("${ADDR}" address),("" string),(true bool),(5 int64),(false bool),("pause\\n" string),(9 int64),(3 int64)} gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit.Registry)`,
     "(true bool)",
   ].join("\n");
   const calls: string[] = [];
@@ -117,8 +117,8 @@ test("rpc helpers decode abci_query", async () => {
       result: { response: { ResponseBase: { Error: null, Data: btoa(raw), Log: "" } } },
     }));
   };
-  const client = new PACTClient({ namespace: "pactdev", rpc: "https://rpc.onyx.testnets.gno.land:443", fetch: fetchImpl });
-  assert.equal(client.paykit, "gno.land/r/pactdev/pact/paykit");
+  const client = new PACTClient({ namespace: "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l", rpc: "https://rpc.onyx.testnets.gno.land:443", fetch: fetchImpl });
+  assert.equal(client.paykit, "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit");
   const custom = new PACTClient({ rpc: "https://rpc.gno.land:443", pkgPath: "gno.land/r/g1example/pact/paykit" });
   assert.equal(custom.paykit, "gno.land/r/g1example/pact/paykit");
   assert.equal(await client.hasReceipt("shop", "order-0001", 1000, "ugnot", ADDR), true);

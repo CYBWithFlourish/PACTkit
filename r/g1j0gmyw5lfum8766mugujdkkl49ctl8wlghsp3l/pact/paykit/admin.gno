@@ -5,7 +5,7 @@ package paykit
 import (
 	"chain/runtime"
 
-	"gno.land/p/pactdev/pact/policy"
+	"gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
 )
 
 // CreateRegistry opens a registry. The caller becomes admin.

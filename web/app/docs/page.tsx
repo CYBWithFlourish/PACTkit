@@ -8,8 +8,8 @@ export default function GettingStartedPage() {
     <>
       <h1>Getting started</h1>
       <p>
-        PACT Kit is two modules plus an optional demo realm. Replace <code>pactdev</code> with your
-        namespace (<code>scripts/set-ns.sh</code>).
+        PACT Kit is two modules plus an optional demo realm. The namespace is{" "}
+        <code>g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l</code>. <code>scripts/set-ns.sh</code> rewrites it.
       </p>
 
       <h2>Packages</h2>
@@ -22,16 +22,16 @@ export default function GettingStartedPage() {
         </thead>
         <tbody>
           <tr>
-            <td>p/pactdev/pact/policy</td>
-            <td>gno.land/p/pactdev/pact/policy</td>
+            <td>p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy</td>
+            <td>gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy</td>
           </tr>
           <tr>
-            <td>r/pactdev/pact/paykit</td>
-            <td>gno.land/r/pactdev/pact/paykit</td>
+            <td>r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit</td>
+            <td>gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit</td>
           </tr>
           <tr>
-            <td>r/pactdev/pact/demo_store</td>
-            <td>gno.land/r/pactdev/pact/demo_store</td>
+            <td>r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/demo_store</td>
+            <td>gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/demo_store</td>
           </tr>
         </tbody>
       </table>
@@ -52,8 +52,8 @@ make test`}
       <h2>Direct import</h2>
       <CodeBlock
         title="caller.gno"
-        code={`import "gno.land/p/pactdev/pact/policy"
-import "gno.land/r/pactdev/pact/paykit"
+        code={`import "gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
+import "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 
 func Buy(cur realm, nonce string) {
     paykit.PayRegistry(cross(cur), "shop", nonce, 1000, "ugnot", receiver)

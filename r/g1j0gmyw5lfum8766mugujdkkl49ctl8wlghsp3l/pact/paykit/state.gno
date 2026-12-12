@@ -7,11 +7,11 @@ import (
 	"strings"
 
 	"gno.land/p/nt/avl/v0"
-	"gno.land/p/pactdev/pact/policy"
+	"gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
 )
 
 // pkgPath is the realm path. scripts/set-ns.sh rewrites the namespace in it.
-const pkgPath = "gno.land/r/pactdev/pact/paykit"
+const pkgPath = "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 
 const (
 	maxPage      = 20

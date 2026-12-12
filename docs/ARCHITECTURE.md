@@ -2,7 +2,7 @@
 
 PACT Kit is three Gno packages. None of them defines `init`. Package state is the zero value of `avl.Tree` plus explicit `Setup` on the demo realm. That keeps GPAS (`gpao`) verification inside its 10 second budget.
 
-## `gno.land/p/pactdev/pact/policy`
+## `gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy`
 
 Pure package. No realm storage. The caller owns `*Ledger`.
 
@@ -93,7 +93,7 @@ func (l *Ledger) Buckets(key string) int
 
 A nil `*Ledger` reads as zero. `Add` on nil returns `policy: nil ledger`.
 
-## `gno.land/r/pactdev/pact/paykit`
+## `gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit`
 
 Realm. Storage is five unexported `avl.Tree` values: registries, receipts, receipt order, ledgers, and custody balances. Getters return struct copies. Nothing returns `*avl.Tree` or `*policy.Ledger`.
 
@@ -143,7 +143,7 @@ Receipts with `ExpiryBlocks == 0` do not expire. Otherwise `ExpiresHeight = payH
 - `registry/<name>`: fields, canonical policy, `PayRegistry` txlink, recent receipts
 - `registry/<name>/receipts?offset=&limit=`: page of receipts, limit capped at 20
 
-## `gno.land/r/pactdev/pact/demo_store`
+## `gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/demo_store`
 
 Imports `policy` and `paykit`.
 

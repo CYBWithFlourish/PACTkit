@@ -3,8 +3,8 @@
 import { useState } from "react";
 import { CodeBlock } from "./CodeBlock";
 
-const gno = `import "gno.land/p/pactdev/pact/policy"
-import "gno.land/r/pactdev/pact/paykit"
+const gno = `import "gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
+import "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 
 spec := policy.AllSpec(
     policy.PauseSpec(),

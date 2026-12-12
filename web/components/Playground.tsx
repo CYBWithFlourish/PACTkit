@@ -33,8 +33,8 @@ function readWallet(): AdenaWallet | undefined {
 }
 
 const initial: DemoForm = {
-  namespace: "pactdev",
-  pkgPath: paykitPath("pactdev"),
+  namespace: "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l",
+  pkgPath: paykitPath("g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l"),
   chainId: ONYX_CHAIN_ID,
   remote: ONYX_RPC,
   caller: PAYER,

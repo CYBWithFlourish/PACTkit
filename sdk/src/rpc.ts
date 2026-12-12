@@ -141,7 +141,7 @@ export class PACTClient {
   private readonly fetchImpl: typeof fetch;
 
   constructor(opts: PACTClientOptions) {
-    this.namespace = opts.namespace ?? "pactdev";
+    this.namespace = opts.namespace ?? "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l";
     this.rpc = opts.rpc.replace(/\/$/, "");
     this.paykit = opts.pkgPath ?? paykitPath(this.namespace);
     this.demoStore = demoStorePath(this.namespace);

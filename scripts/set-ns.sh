@@ -37,7 +37,7 @@ done < <(find "$ROOT" -type f \
   ! -path '*/.git/*' \
   ! -path '*/node_modules/*' \
   \( -name '*.gno' -o -name '*.md' -o -name '*.toml' -o -name '*.sh' \
-     -o -name '*.ts' -o -name 'Makefile' -o -name '.env.example' -o -name '.pact-ns' \) \
+     -o -name '*.ts' -o -name '*.tsx' -o -name 'Makefile' -o -name '.env.example' -o -name '.pact-ns' \) \
   -print0)
 
 if [[ -d "$ROOT/p/$OLD" ]]; then

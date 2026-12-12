@@ -10,13 +10,13 @@ import (
 	"time"
 
 	"gno.land/p/nt/avl/v0"
-	"gno.land/p/pactdev/pact/policy"
-	"gno.land/r/pactdev/pact/paykit"
+	"gno.land/p/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/policy"
+	"gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 )
 
 const (
-	pkgPath      = "gno.land/r/pactdev/pact/demo_store"
-	paykitPath   = "gno.land/r/pactdev/pact/paykit"
+	pkgPath      = "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/demo_store"
+	paykitPath   = "gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit"
 	registryName = "demo_store"
 )
 

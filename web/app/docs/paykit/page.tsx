@@ -37,7 +37,7 @@ func ClearPolicy(cur realm, name string)`}
       <CodeBlock
         title="gnokey"
         code={`gnokey maketx call \\
-  -pkgpath gno.land/r/pactdev/pact/paykit \\
+  -pkgpath gno.land/r/g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l/pact/paykit \\
   -func PayRegistry \\
   -args shop \\
   -args order-0001 \\
@@ -101,7 +101,7 @@ func Render(path string) string`}
         title="typescript"
         code={`import { ONYX_RPC, PACTClient } from "@pactkit/sdk";
 
-const client = new PACTClient({ namespace: "pactdev", rpc: ONYX_RPC });
+const client = new PACTClient({ namespace: "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l", rpc: ONYX_RPC });
 const ok = await client.hasReceipt("shop", nonce, 1000, "ugnot", receiver);
 const receipt = await client.getReceipt("shop", nonce, 1000, "ugnot", receiver);
 const page = await client.render("registry/shop");`}

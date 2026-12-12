@@ -1,4 +1,4 @@
-export const DEFAULT_NAMESPACE = "pactdev";
+export const DEFAULT_NAMESPACE = "g1j0gmyw5lfum8766mugujdkkl49ctl8wlghsp3l";
 
 export const ONYX_RPC = "https://rpc.onyx.testnets.gno.land:443";
 export const MAINNET_RPC = "https://rpc.gno.land:443";
