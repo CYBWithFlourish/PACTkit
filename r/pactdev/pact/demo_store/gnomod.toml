@@ -1,0 +1,2 @@
+module = "gno.land/r/pactdev/pact/demo_store"
+gno = "0.9"
