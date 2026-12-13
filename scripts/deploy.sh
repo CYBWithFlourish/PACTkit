@@ -30,9 +30,10 @@ else
 fi
 
 : "${KEY_NAME:?set KEY_NAME to the gnokey key that owns the namespace}"
-GAS_FEE="${GAS_FEE:-1000000ugnot}"
-GAS_WANTED="${GAS_WANTED:-10000000}"
-MAX_DEPOSIT="${MAX_DEPOSIT:-1000000ugnot}"
+# 100M gas. 100000ugnot is 0.1 GNOT, which pays for that limit at 1ugnot/1000 gas.
+GAS_FEE="${GAS_FEE:-100000ugnot}"
+GAS_WANTED="${GAS_WANTED:-100000000}"
+MAX_DEPOSIT="${MAX_DEPOSIT:-200000ugnot}"
 
 add_one() {
   local path="$1"

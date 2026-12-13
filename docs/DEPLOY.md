@@ -17,6 +17,11 @@ Packages must be added in this order. Each one imports the previous one, and GPA
 
 `scripts/deploy.sh testnet` and `scripts/deploy.sh mainnet` use those defaults unless `.env` sets `CHAIN_ID` and `REMOTE`.
 
+If `https://rpc.onyx.testnets.gno.land:443` is degraded or catching up, these `onyx-1` endpoints have been verified:
+
+- `https://gno.rpc.testnet.cumulo.me:443`
+- `https://gnoland-testnet-rpc.itrocket.net:443`
+
 Gnoweb pages, after the namespace is real:
 
 - Onyx: `https://onyx.testnets.gno.land/r/<ns>/pact/paykit`
@@ -29,10 +34,12 @@ Gnoweb pages, after the namespace is real:
 Every `gnokey maketx addpkg` passes flat fee flags. Defaults:
 
 ```
--gas-fee 1000000ugnot
--gas-wanted 10000000
--max-deposit 1000000ugnot
+-gas-fee 100000ugnot
+-gas-wanted 100000000
+-max-deposit 200000ugnot
 ```
+
+Measured on `onyx-1`: `policy` used about 69.5M gas, `paykit` about 46.9M gas, and `demo_store` about 19.0M gas. Both `onyx-1` and `gnoland-1` price gas at `1ugnot / 1000 gas`. `100000ugnot` is 0.1 GNOT and pays for the 100M gas limit. Three deploys stay well under 1 GNOT. `10000000` gas-wanted ran out of gas, and `1000000ugnot` per transaction overpaid by about 10x.
 
 Override with `GAS_FEE`, `GAS_WANTED`, and `MAX_DEPOSIT`. `KEY_NAME` is required (the local `gnokey` key that owns the namespace).
 
@@ -49,9 +56,9 @@ Equivalent manual add for the policy package:
 gnokey maketx addpkg \
   -pkgpath "gno.land/p/<ns>/pact/policy" \
   -pkgdir "p/<ns>/pact/policy" \
-  -gas-fee 1000000ugnot \
-  -gas-wanted 10000000 \
-  -max-deposit 1000000ugnot \
+  -gas-fee 100000ugnot \
+  -gas-wanted 100000000 \
+  -max-deposit 200000ugnot \
   -chainid onyx-1 \
   -remote "https://rpc.onyx.testnets.gno.land:443" \
   <key>
@@ -78,9 +85,9 @@ gnokey maketx call \
   -pkgpath "gno.land/r/<ns>/pact/demo_store" \
   -func Setup \
   -args 1000000 \
-  -gas-fee 1000000ugnot \
-  -gas-wanted 10000000 \
-  -max-deposit 1000000ugnot \
+  -gas-fee 100000ugnot \
+  -gas-wanted 100000000 \
+  -max-deposit 200000ugnot \
   -chainid onyx-1 \
   -remote "https://rpc.onyx.testnets.gno.land:443" \
   <key>

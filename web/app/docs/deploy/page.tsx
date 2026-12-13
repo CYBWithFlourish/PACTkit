@@ -41,7 +41,11 @@ export default function DeployPage() {
       </table>
       <p>
         Gnoweb: <code>https://onyx.testnets.gno.land/r/&lt;ns&gt;/pact/paykit</code> and{" "}
-        <code>https://gno.land/r/&lt;ns&gt;/pact/paykit</code>.
+        <code>https://gno.land/r/&lt;ns&gt;/pact/paykit</code>. If{" "}
+        <code>https://rpc.onyx.testnets.gno.land:443</code> is degraded or catching up, these{" "}
+        <code>onyx-1</code> endpoints have been verified:{" "}
+        <code>https://gno.rpc.testnet.cumulo.me:443</code> and{" "}
+        <code>https://gnoland-testnet-rpc.itrocket.net:443</code>.
       </p>
 
       <h2>Commands</h2>
@@ -54,17 +58,19 @@ make deploy-mainnet`}
       />
       <p>
         Every <code>addpkg</code> passes <code>-gas-fee</code>, <code>-gas-wanted</code>, and{" "}
-        <code>-max-deposit</code>. Defaults are <code>1000000ugnot</code>, <code>10000000</code>, and{" "}
-        <code>1000000ugnot</code>.
+        <code>-max-deposit</code>. Defaults are <code>100000ugnot</code> (0.1 GNOT), <code>100000000</code>{" "}
+        (100M gas), and <code>200000ugnot</code> (0.2 GNOT). Both <code>onyx-1</code> and <code>gnoland-1</code>{" "}
+        price gas at <code>1ugnot / 1000 gas</code>. On Onyx, <code>policy</code> used about 69.5M gas,{" "}
+        <code>paykit</code> about 46.9M, and <code>demo_store</code> about 19.0M.
       </p>
       <CodeBlock
         title="addpkg"
         code={`gnokey maketx addpkg \\
   -pkgpath "gno.land/p/<ns>/pact/policy" \\
   -pkgdir "p/<ns>/pact/policy" \\
-  -gas-fee 1000000ugnot \\
-  -gas-wanted 10000000 \\
-  -max-deposit 1000000ugnot \\
+  -gas-fee 100000ugnot \\
+  -gas-wanted 100000000 \\
+  -max-deposit 200000ugnot \\
   -chainid onyx-1 \\
   -remote "https://rpc.onyx.testnets.gno.land:443" \\
   <key>`}
